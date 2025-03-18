@@ -1,0 +1,1 @@
+Das Frontend der Anwendung ist in Angular geschrieben. 
